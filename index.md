@@ -12,6 +12,8 @@ header:
       url: /equipo/
     - label: "Novedades"
       url: /novedades/
+    - label: "Academia"
+      url: /academia/
 excerpt: >
   Brigada mixta humanoide–cuadrúpedos con IA avanzada, para búsqueda y rescate en escenarios de desastre.
 
